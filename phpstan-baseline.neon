@@ -1,0 +1,253 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Called ''where'' on Laravel collection, but could have been retrieved as a query\.$#'
+			identifier: larastan.noUnnecessaryCollectionCall
+			count: 2
+			path: app/Http/Controllers/BotController.php
+
+		-
+			message: '#^Relation ''assignments'' is not found in App\\Models\\DynamicProgram model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/DynamicProgramController.php
+
+		-
+			message: '#^Relation ''student'' is not found in App\\Models\\GroupTeacherRole model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/GroupTeacherRoleController.php
+
+		-
+			message: '#^Relation ''leagueRound'' is not found in App\\Models\\LeagueMatch model\.$#'
+			identifier: larastan.relationExistence
+			count: 2
+			path: app/Http/Controllers/LeagueRoundController.php
+
+		-
+			message: '#^Relation ''promises'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/PromiseController.php
+
+		-
+			message: '#^Relation ''ramadanProperties'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/RamadanProgramController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:create\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:destroy\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:edit\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:show\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:store\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaCategoryController\:\:update\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Relation ''redaSubCategory'' is not found in App\\Models\\RedaCategory model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/RedaCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:create\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:destroy\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:edit\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:index\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:show\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:store\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaItemController\:\:update\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaItemController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaRecordController\:\:create\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaRecordController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaRecordController\:\:edit\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaRecordController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaRecordController\:\:index\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaRecordController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaRecordController\:\:show\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaRecordController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:create\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:destroy\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:edit\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:index\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:show\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:store\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Method App\\Http\\Controllers\\RedaSubCategoryController\:\:update\(\) should return Illuminate\\Http\\Response but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: app/Http/Controllers/RedaSubCategoryController.php
+
+		-
+			message: '#^Relation ''achievements'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/StudentAchievementController.php
+
+		-
+			message: '#^Relation ''onlineAvailabilitySlots'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 2
+			path: app/Http/Controllers/StudentController.php
+
+		-
+			message: '#^Relation ''truthPrograms'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/TruthProgramController.php
+
+		-
+			message: '#^Relation ''truthPrograms'' is not found in App\\Models\\Student model\.$#'
+			identifier: larastan.relationExistence
+			count: 1
+			path: app/Http/Controllers/TruthTicketController.php
+
+		-
+			message: '#^Called ''pluck'' on Laravel collection, but could have been retrieved as a query\.$#'
+			identifier: larastan.noUnnecessaryCollectionCall
+			count: 1
+			path: app/Models/Group.php
+
+		-
+			message: '#^Property ''surah_index'' does not exist in model\.$#'
+			identifier: rules.modelAppends
+			count: 1
+			path: app/Models/Repeat.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Session\:\:\$students\.$#'
+			identifier: property.notFound
+			count: 10
+			path: app/Models/Session.php
+
+		-
+			message: '#^Relation ''student'' is not found in App\\Models\\QuranRecord model\.$#'
+			identifier: larastan.relationExistence
+			count: 3
+			path: app/Models/Session.php
+
+		-
+			message: '#^Relation ''student'' is not found in App\\Models\\RepeatRecord model\.$#'
+			identifier: larastan.relationExistence
+			count: 3
+			path: app/Models/Session.php
+
+		-
+			message: '#^Access to an undefined property App\\Models\\Student\:\:\$records\.$#'
+			identifier: property.notFound
+			count: 1
+			path: app/Models/Student.php
+
+		-
+			message: '#^Called ''pluck'' on Laravel collection, but could have been retrieved as a query\.$#'
+			identifier: larastan.noUnnecessaryCollectionCall
+			count: 1
+			path: app/helpers.php

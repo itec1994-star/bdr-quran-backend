@@ -1,0 +1,17 @@
+# GrumPHP Configuration
+# =====================
+# This configuration runs GrumPHP inside the Docker container using Laravel Sail.
+#
+# After composer install, run: ./vendor/bin/sail exec laravel.test vendor/bin/grumphp git:init
+# Or use: make grumphp-init
+
+grumphp:
+  stop_on_failure: true
+
+  # Configure GrumPHP to run inside Docker container
+  git_hook_variables:
+    EXEC_GRUMPHP_COMMAND: './vendor/bin/sail exec -T laravel.test'
+
+  tasks:
+    composer_script:
+      script: pre-commit

@@ -1,0 +1,33 @@
+deploy-live:
+  only:
+    - master
+  stage: deploy
+  script:
+    - SANITIZED_CI_PROJECT_NAME=tarteeby-backend
+    - docker exec $SANITIZED_CI_PROJECT_NAME git reset --hard HEAD
+    - docker exec $SANITIZED_CI_PROJECT_NAME git pull origin master
+    - docker exec $SANITIZED_CI_PROJECT_NAME composer install --no-dev --optimize-autoloader
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan migrate --force
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan optimize
+    - docker exec $SANITIZED_CI_PROJECT_NAME chown -R www-data:995 .
+    # tarteeby-mz clone
+    - SANITIZED_CI_PROJECT_NAME=tarteeby-mz-backend
+    - docker exec $SANITIZED_CI_PROJECT_NAME git reset --hard HEAD
+    - docker exec $SANITIZED_CI_PROJECT_NAME git pull origin master
+    - docker exec $SANITIZED_CI_PROJECT_NAME composer install --no-dev --optimize-autoloader
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan migrate --force
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan optimize
+    - docker exec $SANITIZED_CI_PROJECT_NAME chown -R www-data:995 .
+
+deploy-staging:
+  only:
+    - staging
+  stage: deploy
+  script:
+    - SANITIZED_CI_PROJECT_NAME=tarteeby-backend-staging
+    - docker exec $SANITIZED_CI_PROJECT_NAME git reset --hard HEAD
+    - docker exec $SANITIZED_CI_PROJECT_NAME git pull origin staging
+    - docker exec $SANITIZED_CI_PROJECT_NAME composer install --no-dev --optimize-autoloader
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan migrate --force
+    - docker exec $SANITIZED_CI_PROJECT_NAME php artisan optimize
+    - docker exec $SANITIZED_CI_PROJECT_NAME chown -R www-data:995 .
